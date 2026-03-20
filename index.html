@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>吴楚彤 - 前端作品集</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        nav {
+            background: #2c3e50;
+            color: white;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .nav-links a:hover {
+            color: #3498db;
+        }
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+        .section-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #2c3e50;
+        }
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .skill-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .project-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+        .project-img {
+            height: 200px;
+            background: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+        }
+        .project-info {
+            padding: 1.5rem;
+        }
+        .project-info h3 {
+            margin-bottom: 0.5rem;
+            color: #2c3e50;
+        }
+        .project-tags {
+            display: flex;
+            gap: 0.5rem;
+            margin: 1rem 0;
+        }
+        .tag {
+            background: #e3f2fd;
+            color: #1976d2;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+        .contact {
+            text-align: center;
+            background: white;
+            padding: 3rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .contact p {
+            margin: 1rem 0;
+        }
+        .contact a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #2c3e50;
+            color: white;
+            margin-top: 4rem;
+        }
+        @media (max-width: 768px) {
+            .nav-links {
+                gap: 1rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="nav-container">
+        <div class="logo">吴楚彤的作品集</div>
+        <div class="nav-links">
+            <a href="#home">首页</a>
+            <a href="#skills">技能</a>
+            <a href="#projects">项目</a>
+            <a href="#contact">联系我</a>
+        </div>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <h1>你好，我是吴楚彤</h1>
+    <p>一名大三学生，专注于前端开发，喜欢构建美观、高性能的 Web 应用</p>
+</section>
+
+<section class="container" id="skills">
+    <h2 class="section-title">我的技能</h2>
+    <div class="skills">
+        <div class="skill-card">
+            <h3>HTML5</h3>
+            <p>语义化标签、表单处理</p>
+        </div>
+        <div class="skill-card">
+            <h3>CSS3</h3>
+            <p>Flexbox/Grid、响应式布局</p>
+        </div>
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>ES6+、DOM操作、事件处理</p>
+        </div>
+        <div class="skill-card">
+            <h3>Vue3</h3>
+            <p>组件化、响应式数据</p>
+        </div>
+        <div class="skill-card">
+            <h3>Git</h3>
+            <p>版本控制、协作开发</p>
+        </div>
+        <div class="skill-card">
+            <h3>性能优化</h3>
+            <p>懒加载、资源压缩</p>
+        </div>
+    </div>
+</section>
+
+<section class="container" id="projects">
+    <h2 class="section-title">我的项目</h2>
+    <div class="projects">
+        <div class="project-card">
+            <div class="project-img">个人作品集网站</div>
+            <div class="project-info">
+                <h3>个人作品集网站</h3>
+                <p>响应式设计，适配PC与移动端，展示技能与项目，实现图片懒加载与性能优化</p>
+                <div class="project-tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-img">Todo List 管理系统</div>
+            <div class="project-info">
+                <h3>Todo List 待办事项管理系统</h3>
+                <p>实现待办事项增删改查、优先级筛选与本地数据持久化，提升用户效率</p>
+                <div class="project-tags">
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">LocalStorage</span>
+                    <span class="tag">DOM</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container" id="contact">
+    <div class="contact">
+        <h2 class="section-title">联系我</h2>
+        <p>邮箱：<a href="mailto:TongChuWu@163.com">TongChuWu@163.com</a></p>
+        <p>电话：13997519376</p>
+        <p>GitHub：待填写</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 吴楚彤的前端作品集 | 武汉</p>
+</footer>
+
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+
+    document.addEventListener("DOMContentLoaded", function() {
+        const lazyImages = document.querySelectorAll(".project-img");
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const img = entry.target;
+                    img.style.background = "#3498db";
+                    observer.unobserve(img);
+                }
+            });
+        });
+        lazyImages.forEach(img => observer.observe(img));
+    });
+</script>
+
+</body>
+</html>
